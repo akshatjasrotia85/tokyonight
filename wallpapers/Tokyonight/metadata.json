@@ -1,0 +1,8 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Id": "Tokyonight",
+        "Name": "Tokyonight"
+    },
+    "X-KDE-PlasmaImageWallpaper-AccentColor": ""
+}
